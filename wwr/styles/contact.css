@@ -105,7 +105,7 @@ section {
 iframe {
     width: 100%;
     height: 95%;
-    border: 1px solid rgba(0, 0, 0, 0.467);
+    border: 1px solid #00000077;
 
 }
 
@@ -159,7 +159,7 @@ textarea {
     
 }
 input::placeholder{
-    color:rgba(169, 169, 169, 0.689);
+    color:#a9a9a9b0;
 }
 
 .form-item {
@@ -206,7 +206,7 @@ button {
     margin: 0.5rem;
     padding: 1rem;
     border: none;
-    background: darkgray;
+    background: #a9a9a9;
     font-size: 1.1rem;
     cursor: pointer;
     color: var(--accent1-color);
@@ -214,7 +214,7 @@ button {
 
 button:hover,
 button:focus-visible {
-    background: rgba(169, 169, 169, 0.523);
+    background: #a9a9a985;
 }
 
 footer {
