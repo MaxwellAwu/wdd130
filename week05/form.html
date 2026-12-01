@@ -1,0 +1,42 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" pupose="Sign in form that contains user credentials and submit it to a web server">
+</head>
+
+<body>
+    <form>
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <label for="message">message</label>
+        <textarea type="message" id="message" name="message" row="4"></textarea>
+
+        <label><input type="checkbox" id="newspaper" name="newsletter">Send me updates</input></label>
+    </form>
+
+    <fieldset>
+        <legend>Choose one of the options below</legend>
+        <label><input type="radio" name="contact" value="email">Email</input></label>
+        <label><input type="radio" name="contact" value="phone">phone</input></label>
+    </fieldset>
+
+    <form>
+        <label for="username">Fullname:</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="507-284-382">
+        <button type="submit">Submit</button>
+
+
+    </form>
+</body>
+
+</html>
