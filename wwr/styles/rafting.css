@@ -254,27 +254,30 @@ textarea {
 
 fieldset {
     border: none;
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 3rem;
-
+    display: flex;
+    align-items: flex-start;
+    gap: 4.5rem;
+    
+}
+fieldset legend{
+    width:80px;
+    white-space:normal;
+    vertical-align: bottom;
 }
 
 fieldset ul {
     list-style: none;
-    white-space: nowrap;
-    
+    padding: 0;
+    margin: 0;
+}
 
+fieldset li {
+    margin-bottom: .5rem;
 }
 fieldset li{
     margin-bottom: 0.5rem;
 }
 
-fieldset legend {
-    font-size: 1rem;
-    vertical-align:bottom;
-
-}
 
 input,
 select,
