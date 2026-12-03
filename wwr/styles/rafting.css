@@ -200,12 +200,11 @@ figcaption {
     text-align: start;
 
 }
+
 .head-2 {
     text-align: center;
     margin: 0.8rem;
 }
-
-
 
 .address h1 {
     text-align: center;
@@ -254,40 +253,42 @@ textarea {
 
 fieldset {
     border: none;
-    display: flex;
-    align-items: flex-start;
-    gap: 4.5rem;
-    
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    column-gap: 4.5rem;
+    align-items: center;
+
 }
-fieldset legend{
-    width:80px;
-    white-space:normal;
-    vertical-align: bottom;
+
+legend {
+    max-width: 80px;
+    grid-column: 1;
+    padding: 0;
+    margin: 0;
+    grid-row: 1;
 }
 
 fieldset ul {
+    grid-column: 2;
     list-style: none;
-    padding: 0;
-    margin: 0;
+    grid-row: 1;
+
 }
 
 fieldset li {
     margin-bottom: .5rem;
 }
-fieldset li{
-    margin-bottom: 0.5rem;
-}
-
 
 input,
 select,
 textarea {
     padding: 0.5rem;
     font-size: 1rem;
-    
+
 }
-input::placeholder{
-    color:#7e7c7c85;
+
+input::placeholder {
+    color: #7e7c7c85;
 }
 
 .form-item {
@@ -326,7 +327,7 @@ input[type="checkbox"] {
     margin-left: 0.5rem;
     white-space: nowrap;
     font-size: var(--font-size);
-    
+
 }
 
 button {
@@ -344,4 +345,3 @@ button:hover,
 button:focus-visible {
     background: #a9a9a985;
 }
-
