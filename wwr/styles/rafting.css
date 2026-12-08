@@ -465,35 +465,6 @@ button:focus-visible {
 
 }
 
-.article-1,
-.article-2,
-.article-3 {
-    max-width: 400px;
-    background-color: #c1cbcb8f;
-    margin: 0 auto;
-    text-align: center;
-    box-shadow: 0 4px 4px #00000080;
-}
-
-.article-1 {
-    position: absolute;
-
-}
-
-.article-3 {
-    position: absolute;
-}
-
-.article-2 {
-    position: absolute;
-
-}
-
-.figure-cards2 img {
-    border: 1px solid #00000045;
-    box-shadow: 0px 3px 2px #0000005f;
-}
-
 .hero-head {
     position: absolute;
     top: 50px;
