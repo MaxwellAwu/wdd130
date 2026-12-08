@@ -365,7 +365,7 @@ button:focus-visible {
     color: var(--accent3-color);
     font-size: var(--font-size);
     padding: 1.2rem;
-    border: 1px solid rgba(0, 0, 0, 0.459);
+    border: 1px solid #00000075;
     box-shadow: 0 3px 0 #00000033;
     font-weight: 400;
 }
