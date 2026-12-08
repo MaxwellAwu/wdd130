@@ -2,11 +2,9 @@
     --heading-font: Times New Roman, Georgia, serif;
     --body-font: Arial, Helvetica, sans-serif;
     --primary-color: #0f476c;
-    --secondary-color: #f0f0f0d9;
     --font-size: 16px;
     --border: 1px solid #212121;
     --accent1-color: #000000;
-    --accent2-color: #0000005a;
     --accent3-color: #ffffff;
     --accent4-color: #0183c4;
 
@@ -101,7 +99,7 @@ article {
 
 }
 
-.art-1 {
+.hero article {
     position: absolute;
     bottom: 50px;
     font-size: 1rem;
@@ -115,7 +113,7 @@ article {
 
 }
 
-.art-1 img {
+.hero article img {
     float: right;
     width: 125px;
     box-shadow: 0 0 5px #000000;
@@ -369,6 +367,7 @@ button:focus-visible {
     padding: 1.2rem;
     border: 1px solid rgba(0, 0, 0, 0.459);
     box-shadow: 0, 3px, 0 #00000033;
+    font-weight: 400;
 }
 
 .sign-form p {
@@ -400,6 +399,7 @@ button:focus-visible {
     padding: 3rem;
     border: 1px solid #0000001a;
     box-shadow: 0 4px 4px #00000080;
+    font-weight: 400;
 
 }
 
