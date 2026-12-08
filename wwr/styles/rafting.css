@@ -405,7 +405,7 @@ button:focus-visible {
 
 .section-article a {
     text-decoration: none;
-    color: #FFD166;
+    color: #ffd166;
 
 }
 
@@ -552,5 +552,5 @@ table caption {
     font-weight: 700;
     color: #f4f4f4;
     margin-bottom: 1rem;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    text-shadow: 2px 2px 4px #000000b3;
 }
